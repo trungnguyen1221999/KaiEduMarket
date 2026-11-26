@@ -24,7 +24,7 @@ An Order becomes Expired when its Stripe Checkout Session expires, replacing the
 Product owner instruction on 2026-11-25 ("let the expires time for stripe"); keeps the order state aligned with what Stripe will still accept.
 
 ## Trade-offs / consequences
-Unpaid orders stay New for 30 minutes, the Stripe Checkout Session lifetime chosen by the product owner (Stripe's minimum, to verify). FR-53 still covers late events.
+Unpaid orders stay Pending for 30 minutes, the Stripe Checkout Session lifetime chosen by the product owner (Stripe's minimum, to verify). FR-53 still covers late events.
 
 ## Evidence
 Product owner answer in the PRD session, 2026-11-25.

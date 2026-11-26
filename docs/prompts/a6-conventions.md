@@ -7,10 +7,10 @@
 ```text
 Read the NFR table in `docs/prd.md` (reliability/quality), `docs/domain-glossary.md`, the Tech Stack and Modules sections of `docs/architecture.md`, and section 5 of `docs/ux.md`. Write 2 code-standard files that you will use to review yourself, specific enough to be applied mechanically.
 
-Fill in by hand: the Kanban tool is [......], the card code format is [e.g. TEDU-123].
+Fill in by hand: the Kanban tool is [......], the card code format is [e.g. KAI-123].
 
 **File 1: `docs/conventions.md`** — only for the stack in architecture.md. Keep the numbered headings exactly; where backend and frontend differ, split into `### Backend` / `### Frontend`.
-1. **Naming** — files, classes, functions, variables, DB tables/columns, API endpoints, git branches, commit messages; one correct and one incorrect example for each. Branches and commits MUST contain the card code (e.g. `feature/TEDU-123-student-registration`, `TEDU-123: add student registration API`). State the rule for converting names from the glossary Code column into class/variable/table names (PascalCase, camelCase, snake_case...).
+1. **Naming** — files, classes, functions, variables, DB tables/columns, API endpoints, git branches, commit messages; one correct and one incorrect example for each. Branches and commits MUST contain the card code (e.g. `feature/KAI-123-student-registration`, `KAI-123: add student registration API`). State the rule for converting names from the glossary Code column into class/variable/table names (PascalCase, camelCase, snake_case...).
 2. **Directory structure** — the standard tree, what each layer contains, mapped to the Modules in architecture.md.
 3. **Coding style** — rules that a formatter/linter/analyzer can enforce are recorded as tool configuration, not described in words.
 4. **Error handling** — how to throw/catch, the error format returned by the API, silent failure is forbidden.

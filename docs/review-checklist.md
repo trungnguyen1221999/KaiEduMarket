@@ -1,0 +1,31 @@
+# Review checklist
+
+- [ ] No hardcoded secret, key, password or connection string in code, config or logs
+- [ ] No TODO or FIXME without a card code `KAI-<number>`
+- [ ] No leftover `console.log`, `Console.WriteLine`, `debugger` or debug print
+- [ ] No arbitrary abbreviation outside the allowed list (conventions.md section 1)
+- [ ] Business names in code, tables, routes and UI copy match the glossary Code and Display columns
+- [ ] The branch name and every commit contain the card code
+- [ ] The diff contains only changes that belong to the current card
+- [ ] `dotnet format --verify-no-changes`, `pnpm lint`, `pnpm typecheck` and `pnpm format:check` pass
+- [ ] Each new command handler has a success test and a failure test; each Domain invariant has a test
+- [ ] A bug fix has a test that failed before the fix and passes after it
+- [ ] Integration tests exist for each new endpoint group, including 401 and 403 cases
+- [ ] Unit coverage of Domain and Application stays at or above 70%
+- [ ] Every API error is a ProblemDetails with `errorCode`; no empty `catch` and no swallowed exception
+- [ ] New endpoints are under `/api/v1`, annotated for OpenAPI, and the API client was regenerated
+- [ ] A new migration is backward compatible or has a written rollback plan, and no applied migration was edited
+- [ ] No new term is used that is missing from the glossary
+- [ ] P1: no business logic in an endpoint, in Infrastructure or in a React component
+- [ ] P2: Domain and Application do not reference Infrastructure, EF Core, Dapper or the Stripe SDK
+- [ ] P3: queries do not reuse write entities, commands do not use Dapper, no SQL string concatenation
+- [ ] P4: no write handler reads or joins another module's tables
+- [ ] P5: no name that differs from the glossary or uses a "Do NOT call it" word
+- [ ] P6: no secret in the repository, and no token, password or Stripe payload in logs
+- [ ] P7: every protected API checks role, ownership or Enrollment itself
+- [ ] P8: an Order becomes Paid only through the verified Stripe webhook or Order resolution
+- [ ] P9: Enrollment, Revenue share and email go through `OutboxMessage`
+- [ ] P10: no silent failure and no success response on error
+- [ ] P11: Video files, playlists, segments and keys are served only after the access check
+- [ ] P12: no frontend database or storage call, no hand edit of `packages/api-client`, no token in `localStorage`
+- [ ] P13: no applied migration edited, no migration breaking the running code without a plan

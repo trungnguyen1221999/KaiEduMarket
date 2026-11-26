@@ -21,7 +21,7 @@ cp <KIT>/templates/CLAUDE.md CLAUDE.v2.md
 === MANUAL INFORMATION ===
 - Project type: [New project | Project in operation]
 - Kanban tool: [Jira | Linear | GitHub Projects | Trello | ...]
-- Card code format: [e.g. TEDU-123]
+- Card code format: [e.g. Kai-123]
 - Board columns: [e.g. Backlog → To Do → In Progress → Review → Done]
 - MCP to the Kanban tool: [Yes — server name | Not yet]
 === END ===
