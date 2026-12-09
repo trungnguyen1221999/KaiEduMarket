@@ -1,0 +1,4 @@
+P:System.DateTime.Now;Use TimeProvider
+P:System.DateTime.UtcNow;Use TimeProvider
+P:System.DateTimeOffset.UtcNow;Use TimeProvider
+M:System.Console.WriteLine(System.String);Use ILogger

@@ -1,0 +1,11 @@
+{
+  "name": "@kaieduemarket/admin",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build": "echo \"admin: no build yet\"",
+    "lint": "echo \"admin: no lint yet\"",
+    "typecheck": "echo \"admin: no typecheck yet\"",
+    "format:check": "echo \"admin: no format check yet\""
+  }
+}

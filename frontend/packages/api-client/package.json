@@ -1,0 +1,11 @@
+{
+  "name": "@kaieduemarket/api-client",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build": "echo \"api-client: no build yet\"",
+    "lint": "echo \"api-client: no lint yet\"",
+    "typecheck": "echo \"api-client: no typecheck yet\"",
+    "format:check": "echo \"api-client: no format check yet\""
+  }
+}

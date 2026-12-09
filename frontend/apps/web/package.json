@@ -1,0 +1,11 @@
+{
+  "name": "@kaieduemarket/web",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build": "echo \"web: no build yet\"",
+    "lint": "echo \"web: no lint yet\"",
+    "typecheck": "echo \"web: no typecheck yet\"",
+    "format:check": "echo \"web: no format check yet\""
+  }
+}

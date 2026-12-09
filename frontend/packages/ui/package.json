@@ -1,0 +1,11 @@
+{
+  "name": "@kaieduemarket/ui",
+  "private": true,
+  "version": "0.0.0",
+  "scripts": {
+    "build": "echo \"ui: no build yet\"",
+    "lint": "echo \"ui: no lint yet\"",
+    "typecheck": "echo \"ui: no typecheck yet\"",
+    "format:check": "echo \"ui: no format check yet\""
+  }
+}

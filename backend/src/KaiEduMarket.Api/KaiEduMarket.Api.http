@@ -1,0 +1,6 @@
+@KaiEduMarket.Api_HostAddress = http://localhost:5197
+
+GET {{KaiEduMarket.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

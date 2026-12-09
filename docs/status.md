@@ -11,7 +11,7 @@ Backlog and progress of the MVP. Sources: [prd.md](prd.md), [architecture.md](ar
 Cards inside a phase can run in parallel unless a dependency says otherwise. Phases overlap where dependencies allow (for example phase 7 starts when its backend cards are done).
 
 ### Phase 0: Foundations
-- [ ] KAI-1 Backend solution skeleton and build rules · Epic: Platform · Depends: none
+- [~] KAI-1 Monorepo bootstrap: pnpm + Turborepo workspace and .NET solution with Clean Architecture (Domain, Application, Infrastructure, Api), gitignore and secrets excluded · Epic: Platform · Depends: none
 - [ ] KAI-2 Platform module: pipeline, errors, health, versioning · Epic: Platform · Depends: KAI-1
 - [ ] KAI-3 Persistence foundation and local environment · Epic: Platform · Depends: KAI-1
 - [ ] KAI-4 Frontend monorepo and UI package · Epic: Frontend foundation · Depends: none
@@ -118,11 +118,15 @@ Every card also meets the Definition of Done and [review-checklist.md](review-ch
 
 ### Phase 0
 
-**KAI-1 Backend solution skeleton and build rules** · FR/NFR: NFR-17
-Create the four backend projects and the two test projects with the rules of [conventions.md](conventions.md) section 3.
-- [ ] `dotnet build` of `KaiEduMarket.sln` passes with references pointing inward only
-- [ ] `Directory.Build.props`, `BannedSymbols.txt` and `.editorconfig` are in place and `dotnet format --verify-no-changes` passes
-- [ ] Module folders exist as in conventions section 2
+**KAI-1 Monorepo bootstrap: pnpm + Turborepo workspace and .NET solution skeleton** · FR/NFR: NFR-17
+Initialize the repository as a single monorepo: a pnpm workspace managed by Turborepo for the frontend packages, and a `.NET` solution for the backend, following Clean Architecture with four backend projects (`Domain`, `Application`, `Infrastructure`, `Api`) plus the two test projects, per the rules of [conventions.md](conventions.md) section 3.
+- [x] `pnpm-workspace.yaml` and root `turbo.json` are added; frontend packages are empty placeholders for now
+- [x] `KaiEduMarket.sln` contains the four Clean Architecture projects (`Domain`, `Application`, `Infrastructure`, `Api`) with references pointing inward only (`Api` → `Infrastructure`/`Application` → `Domain`), plus the two test projects
+- [x] `Directory.Build.props`, `BannedSymbols.txt` and `.editorconfig` are in place and `dotnet format --verify-no-changes` passes
+- [x] Module folders exist as in conventions section 2
+- [x] Root `.gitignore` excludes build artifacts, `node_modules`, `secrets.json` and `.env`/`.env.*` files; no secret or env file is tracked in git
+- [x] On a clean machine, `pnpm install` and `dotnet build` both complete successfully
+- [x] `pnpm turbo build` runs successfully across the (currently empty) frontend packages
 
 **KAI-2 Platform module: pipeline, errors, health, versioning** · FR/NFR: FR-26, NFR-09, NFR-13, NFR-15
 Mediator with a validation behavior, one exception middleware, correlation id, health endpoints, URL versioning, OpenAPI, CORS and security headers.
